@@ -1,6 +1,6 @@
 Communication Channels
 ======================
-If you have any question about XWT or do you want to contribute a discussion group for XWT is available here:
+If you have any questions about XWT, or you want to contribute, a discussion group for XWT is available here:
 
 http://groups.google.com/group/xwt-list
 
