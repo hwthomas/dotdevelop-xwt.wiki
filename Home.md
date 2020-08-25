@@ -1,1 +1,11 @@
-Welcome to the dotdevelop-xwt wiki!  Copied from github.com/mono/xwt wiki.
+Welcome to XWT!
+
+This is a list of documents that explain how XWT works:
+
+* [[Overview]]
+* [[Layout Model]]
+* [[Images]]
+* [[Drag and Drop]]
+* [[Drawing]]
+* [[Vbox and Hbox]]
+* [[Contributing]]
